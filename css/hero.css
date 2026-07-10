@@ -1,0 +1,73 @@
+/* ── Hero ── */
+.hero {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(155deg, #4a1c0a 0%, #7a3b1e 35%, #9b4f2a 65%, #5c2510 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9rem;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.60) 50%, rgba(0,0,0,0.10));
+}
+
+.hero-floats {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hero-floats span {
+  position: absolute;
+  filter: drop-shadow(0 4px 14px rgba(0,0,0,0.35));
+}
+
+.f1 { font-size: 6rem; right: 8px;   top: 18px;    animation: float1 5s   ease-in-out infinite; }
+.f2 { font-size: 5rem; right: 82px;  top: 65px;    animation: float2 6s   ease-in-out infinite; }
+.f3 { font-size: 7rem; right: -8px;  bottom: 70px; animation: float1 7s   ease-in-out infinite; }
+.f4 { font-size: 5rem; right: 72px;  bottom: 28px; animation: float2 5.5s ease-in-out infinite; }
+
+@keyframes float1 {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-12px); }
+}
+
+@keyframes float2 {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-16px); }
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 28px 22px 36px;
+}
+
+.hero-content h1 {
+  font-size: 30px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.9);
+  line-height: 1.65;
+  margin-bottom: 22px;
+  max-width: 230px;
+}

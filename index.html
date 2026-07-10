@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barn Drk Mai — Fresh Flowers, Delivered Daily</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/collection.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav>
+    <a class="nav-logo" href="#">
+      <div class="nav-logo-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"/></svg>
+      </div>
+      Barn Drk Mai
+    </a>
+    <div class="nav-icons">
+      <i class="ti ti-search"></i>
+      <div class="cart-wrapper" onclick="showToast('Cart: ' + cartCount + ' item(s)')">
+        <i class="ti ti-shopping-cart"></i>
+        <div class="cart-badge" id="cart-badge">0</div>
+      </div>
+      <i class="ti ti-user"></i>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="hero-bg">🌺</div>
+    <div class="hero-overlay"></div>
+    <div class="hero-floats">
+      <span class="f1">🌷</span>
+      <span class="f2">🌸</span>
+      <span class="f3">🌻</span>
+      <span class="f4">🌹</span>
+    </div>
+    <div class="hero-content">
+      <h1>Flowers,<br>Delivered Daily</h1>
+      <p>Handcrafted bouquets for every occasion. Same-day delivery available.</p>
+      <a class="btn-pink" href="#collection">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- ── Collection ── -->
+  <section class="section" id="collection">
+    <div class="section-header">
+      <h2>Our Collection</h2>
+      <p>Browse our beautiful selection of fresh flowers<br>and arrangements</p>
+    </div>
+    <div class="filter-row" id="filter-row">
+      <button class="filter-btn active" onclick="filterProducts(this,'all')">All</button>
+      <button class="filter-btn" onclick="filterProducts(this,'bouquets')">Bouquets</button>
+      <button class="filter-btn" onclick="filterProducts(this,'seasonal')">Seasonal</button>
+      <button class="filter-btn" onclick="filterProducts(this,'mixed')">Mixed</button>
+      <button class="filter-btn" onclick="filterProducts(this,'premium')">Premium</button>
+    </div>
+    <div id="products-list"></div>
+  </section>
+
+  <!-- ── About ── -->
+  <section class="about-section" id="about">
+    <h2>About Barn Drk Mai</h2>
+    <p>For over 20 years, we've been bringing joy to our community with the freshest, most beautiful flowers. Our expert florists handcraft each arrangement with care and attention to detail.</p>
+    <p>We source our flowers from local growers and sustainable farms, ensuring quality while supporting our community and the environment.</p>
+    <div class="stats-row">
+      <div class="stat">
+        <span class="stat-num">20+</span>
+        <span class="stat-label">Years</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">50K+</span>
+        <span class="stat-label">Happy Customers</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Fresh Guarantee</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ── -->
+  <section class="contact-section" id="contact">
+    <div class="section-header">
+      <h2>Get In Touch</h2>
+      <p>We'd love to hear from you</p>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon"><i class="ti ti-phone"></i></div>
+      <h4>Phone</h4>
+      <p>(555)88888888</p>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon"><i class="ti ti-mail"></i></div>
+      <h4>Email</h4>
+      <p>kopinew00@gmail.com</p>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon"><i class="ti ti-map-pin"></i></div>
+      <h4>Location</h4>
+      <p>123 Garden Street, New York, NY 10001</p>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-logo">
+      <div class="footer-logo-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"/></svg>
+      </div>
+      Barn Drk Mai
+    </div>
+    <p>Beautiful flowers, thoughtfully arranged and delivered with love since 2026.</p>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#collection">Bouquets</a>
+        <a href="#collection">Seasonal</a>
+        <a href="#collection">Premium</a>
+        <a href="#collection">Mixed</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Delivery Info</a>
+        <a href="#">Care Guide</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Barn Drk Mai. All rights reserved.</div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Scripts -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+/* ── Contact ── */
+.contact-section {
+  padding: 36px 20px 44px;
+  background: #f7f7fc;
+}
+
+.contact-section .section-header h2 {
+  font-size: 27px;
+}
+
+.contact-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 26px 20px;
+  text-align: center;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 10px rgba(0,0,0,0.06);
+  transition: transform 0.2s;
+}
+
+.contact-card:hover { transform: translateY(-3px); }
+
+.contact-icon {
+  width: 54px;
+  height: 54px;
+  background: #fce4ec;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 13px;
+  font-size: 22px;
+  color: #ff2d78;
+}
+
+.contact-card h4 { font-size: 15px; font-weight: 700; color: #111; margin-bottom: 6px; }
+.contact-card p  { font-size: 13px; color: #666; }

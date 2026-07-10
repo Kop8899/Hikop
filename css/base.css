@@ -1,0 +1,86 @@
+/* ── Reset & Base ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  color: #111111;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+/* ── Shared Section Layout ── */
+.section {
+  padding: 36px 20px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.section-header h2 {
+  font-size: 27px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.section-header p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.65;
+}
+
+/* ── Shared Button ── */
+.btn-pink {
+  display: inline-block;
+  background: #ff2d78;
+  color: #fff;
+  padding: 13px 30px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  transition: background 0.2s, transform 0.15s;
+  text-decoration: none;
+}
+
+.btn-pink:hover  { background: #e0005e; transform: scale(1.03); }
+.btn-pink:active { transform: scale(0.98); }
+
+/* ── Toast ── */
+.toast {
+  position: fixed;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%) translateY(90px);
+  background: #111;
+  color: #fff;
+  padding: 13px 24px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+  z-index: 999;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
